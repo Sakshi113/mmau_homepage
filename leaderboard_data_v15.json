@@ -95,6 +95,30 @@
         "Test-mini": "-",
         "Test": "53.13"
       }
+    },
+    {
+      "info": {
+        "name": "AGIBOT WITA-Omni 1.0",
+        "size": "-",
+        "type": "closed",
+        "link": "https://agibot.com/article/231/detail/86.html"
+      },
+      "Sound": {
+        "Test-mini": "-",
+        "Test": "-"
+      },
+      "Music": {
+        "Test-mini": "-",
+        "Test": "-"
+      },
+      "Speech": {
+        "Test-mini": "-",
+        "Test": "-"
+      },
+      "Avg": {
+        "Test-mini": "82.6",
+        "Test": "80.41"
+      }
     }
   ]
 }
