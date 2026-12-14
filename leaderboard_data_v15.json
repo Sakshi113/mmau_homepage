@@ -104,19 +104,19 @@
         "link": "https://agibot.com/article/231/detail/86.html"
       },
       "Sound": {
-        "Test-mini": "-",
-        "Test": "-"
+        "Test-mini": "84.68",
+        "Test": "82.67"
       },
       "Music": {
-        "Test-mini": "-",
-        "Test": "-"
+        "Test-mini": "76.95",
+        "Test": "77.23"
       },
       "Speech": {
-        "Test-mini": "-",
-        "Test": "-"
+        "Test-mini": "86.19",
+        "Test": "81.33"
       },
       "Avg": {
-        "Test-mini": "82.6",
+        "Test-mini": "82.60",
         "Test": "80.41"
       }
     }
