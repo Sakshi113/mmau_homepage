@@ -719,6 +719,30 @@
         "Test-mini": "82.60",
         "Test": "80.41"
       }
+    },
+    {
+      "info": {
+        "name": "Tetractys Nano",
+        "size": "2.3B",
+        "type": "open",
+        "link": "https://huggingface.co/nbKPS/Tetractys-Nano"
+      },
+      "Sound": {
+        "Test-mini": "51.05",
+        "Test": "52.03"
+      },
+      "Music": {
+        "Test-mini": "52.10",
+        "Test": "52.97"
+      },
+      "Speech": {
+        "Test-mini": "55.86",
+        "Test": "67.27"
+      },
+      "Avg": {
+        "Test-mini": "53.00",
+        "Test": "57.42"
+      }
     }
   ]
 }
